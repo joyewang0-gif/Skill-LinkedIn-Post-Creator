@@ -9,7 +9,7 @@
 复制这一行，丢给任何支持 Agent Skills 的 AI 助手（Claude Code / Codex / Cursor / OpenCode 等）：
 
 ```bash
-npx skills add <你的GitHub用户名>/linkedin-skill
+npx skills add joyewang0-gif/Skill-LinkedIn-Post-Creator
 ```
 
 装好后对它说一句就能触发：
@@ -76,5 +76,14 @@ skills/linkedin-coldstart/
 A LinkedIn cold-start coach for export salespeople. It reads a public profile, diagnoses what makes buyers scroll past, then produces publishable posts in English and Chinese — with an anti-AI-tone pass at the end.
 
 ```bash
-npx skills add <your-github-username>/linkedin-skill
+npx skills add joyewang0-gif/Skill-LinkedIn-Post-Creator
 ```
+
+---
+
+## 装不上？
+
+- Node 版本要 ≥ 22.20.0（`node -v` 查）
+- 仓库必须公开
+- 想只装这一个 skill：加 `--skill linkedin-coldstart`
+- 想全局可用（跨项目）：加 `-g`
